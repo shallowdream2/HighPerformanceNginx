@@ -1,0 +1,17 @@
+# Binaries
+bin/
+*.o
+c-epoll-server/echo_server
+
+# Benchmark output
+bench_results.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

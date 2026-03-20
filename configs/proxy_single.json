@@ -1,0 +1,26 @@
+{
+  "listen": ":8080",
+  "backends": [
+    { "addr": "127.0.0.1:9090", "weight": 1 }
+  ],
+  "worker": {
+    "count": 4
+  },
+  "conn_pool": {
+    "max_idle_per_backend": 32,
+    "max_open_per_backend": 128,
+    "idle_timeout": "90s"
+  },
+  "health": {
+    "interval": "5s",
+    "timeout": "2s"
+  },
+  "timeout": {
+    "connect": "3s",
+    "read": "30s",
+    "write": "30s"
+  },
+  "log": {
+    "level": "debug"
+  }
+}
